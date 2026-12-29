@@ -1,0 +1,15 @@
+capture_day_utc,kind,digest_group,modified_day_utc,length_bytes,entries
+2026-12-20,html,na,na,na,1
+2026-12-20,script,A,2026-12-15,418,1
+2026-12-20,script,C,2026-12-15,unstated,1
+2026-12-20,script,D,2026-12-15,unstated,1
+2026-12-21,script,B,2026-12-15,unstated,1
+2026-12-21,script,C,2026-12-15,unstated,1
+2026-12-21,script,D,2026-12-15,unstated,1
+2026-12-22,revisit,na,na,na,1
+2026-12-22,script,A,2026-12-15,418,3
+2026-12-22,script,C,2026-12-15,unstated,1
+2026-12-23,revisit,na,na,na,1
+2026-12-23,script,A,2026-12-15,418,1
+2026-12-23,script,A,2026-12-22,418,1
+2026-12-24,script,C,2026-12-15,unstated,2

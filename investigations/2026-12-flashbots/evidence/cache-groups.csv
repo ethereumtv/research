@@ -1,0 +1,9 @@
+period,locations,a_reports,a_http200,b_reports,b_http200
+early,2,2,2,0,0
+early,7,1,1,0,0
+early,1,1,0,0,0
+late,3,2,2,0,0
+late,4,1,1,0,0
+late,1,1,0,0,0
+late,1,0,0,12,0
+late,1,0,0,3,0

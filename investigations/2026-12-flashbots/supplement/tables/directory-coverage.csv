@@ -1,0 +1,7 @@
+sample,label_group,destinations,status_200,no_200,name_matches
+original,october,97,82,15,12
+original,other,2424,2088,336,1
+extension,october,2,2,0,0
+extension,other,61,41,20,0
+combined,october,99,84,15,12
+combined,other,2485,2129,356,1

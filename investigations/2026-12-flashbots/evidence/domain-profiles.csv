@@ -1,0 +1,10 @@
+basis,domains,neither,frame_only,selector_only,both
+response_linked,2,2,0,0,0
+response_linked,1,1,1,0,0
+response_linked,7,1,0,0,0
+response_linked,2,0,2,0,0
+response_linked,12,0,1,0,0
+response_linked,2,0,0,2,0
+response_linked,8,0,0,1,0
+report_indicator,2,1,0,0,0
+report_indicator,1,0,1,0,0

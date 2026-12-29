@@ -1,0 +1,8 @@
+app,on_six_app_list,search_in_notes
+MetaMask,yes,observed
+imToken,yes,observed
+TronLink,yes,observed
+TokenPocket,yes,observed
+Trust Wallet,yes,not_observed
+Coinbase Wallet,yes,not_observed
+Tonkeeper,no,separate_routine

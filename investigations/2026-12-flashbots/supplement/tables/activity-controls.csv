@@ -1,0 +1,5 @@
+rule,accounts,sampled_matches,other_accounts,matches_passing,others_passing
+two_dates_one_read,459,7,452,2,1
+add_one_topic,459,7,452,2,0
+add_zero_posts_lowest_trust,459,7,452,2,0
+remove_date_rule,459,7,452,3,7

@@ -1,0 +1,9 @@
+sample,region,reports,beacon
+early,inside,10,0
+early,outside,2,2
+late,inside,17,0
+late,outside,9,9
+additional,inside,1,0
+additional,outside,1,1
+omit_two_largest,inside,19,0
+omit_two_largest,outside,7,7

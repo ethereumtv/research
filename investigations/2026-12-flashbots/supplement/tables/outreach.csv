@@ -1,0 +1,5 @@
+group,organizations,first_day_utc,initial_attempts,alternate_address_attempts,initial_delivery_notices
+original,1,2026-12-23,1,0,0
+additional_dec_27,8,2026-12-27,8,1,1
+additional_dec_28,1,2026-12-28,1,0,0
+precautionary,5,2026-12-27,5,2,2

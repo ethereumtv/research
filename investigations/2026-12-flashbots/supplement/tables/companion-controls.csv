@@ -1,0 +1,9 @@
+selection,groups,shared_pair,shared_pair_same_companion,other_pair,other_pair_same_companion,all_same_companion,total_pairs
+earliest,30,14,10,421,99,109,435
+latest,30,14,10,421,99,109,435
+two_bodies_minimum,27,14,10,337,63,73,351
+four_bodies_minimum,20,14,10,176,14,24,190
+omit_cluster_1,26,8,4,317,95,99,325
+omit_cluster_2,27,11,7,340,66,73,351
+omit_cluster_3,26,9,9,316,93,102,325
+omit_clusters_1_2,23,5,1,248,62,63,253

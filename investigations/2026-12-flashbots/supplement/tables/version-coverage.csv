@@ -1,0 +1,9 @@
+sample,label_group,destinations,unlisted,listed_unreadable,readable,complete,matches
+initial,october,82,14,0,68,68,8
+initial,other,2263,1146,1,1116,1114,0
+combined,october,96,14,0,82,81,8
+combined,other,2424,1178,1,1245,1243,0
+rechecked,october,96,14,0,82,81,8
+rechecked,other,2424,576,3,1845,1812,0
+with_lead,october,97,14,0,83,82,9
+with_lead,other,2424,576,3,1845,1812,0

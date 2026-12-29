@@ -1,0 +1,6 @@
+event,utc,seconds_from_first_key,public_notice_minute_utc
+first_key,2026-12-26T14:15:13Z,0,na
+admin_key,2026-12-26T14:18:55Z,222,na
+component_created,2026-12-26T14:24:32Z,559,na
+component_live,2026-12-26T14:24:34Z,561,2026-12-26T14:24Z
+component_removed,2026-12-28T16:25:00Z,180587,2026-12-28T16:25Z

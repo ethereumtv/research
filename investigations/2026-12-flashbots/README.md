@@ -1,0 +1,64 @@
+[Ethereum TV Research](../../README.md) · [Timeline](timeline.md) · [Evidence register](supplement/README.md) · [Sources](SOURCES.md)
+
+# We uncovered a trail from the Flashbots forum to iPhone exploit kits
+
+**Research edition · 29 December 2026**. All times are UTC. The last forum comparison was on 28 December between 18:00 and 18:59. Later operator information is identified separately.
+
+On 23 December we saved the names of the files referenced by four public pages of the Flashbots forum, where people discuss how Ethereum transactions reach the blockchain. We were signed out. A file called Flashcam appeared on all four, including the homepage.
+
+Inside the file, one instruction checked which discussion you were reading before changing its title. A second instruction could ask an outside site for code on any of those pages. It skipped the discussion check. Reading the homepage could be enough to trigger a request.
+
+We requested the outside file separately. The response told a browser to open a hidden page. The outside domain, `googoleapi[.]help`, appeared on [Report URI’s list](https://report-uri.com/threat-intel/ios-exploit-kit-routers) of sites linked to iPhone exploit kits. That gave us a reason to follow the request. We found no evidence that a visitor received an exploit or lost funds through these forums.
+
+[How we recovered the file](supplement/themes.md) · [What the fingerprints show](supplement/tables/fingerprints.csv) · [Earlier work on the kits](SOURCES.md)
+
+## Two device checks
+
+1. **What kind of device does the browser report?** Intervals described a hidden page that could load tracking code on a computer or a phone. It requested an extra file, called a loader, only when the browser identified itself as an iPhone. A computer could therefore record the page and tracking files without ever requesting the loader.
+2. **Which iOS version is it running?** In related attacks, a loader could check the software version to choose an exploit. We have no verified copy of that loader from Intervals. We cannot say which versions, if any, received an exploit there.
+
+Intervals reported that the code it recovered targeted iPhones across browsers. [Three file fingerprints](supplement/browser-comparison.md) connected its partial record to five scans elsewhere. The match stops before any exploit.
+
+[Our wallet comparison](supplement/tables/wallet-apps.csv) distinguishes apps named in separate research from apps for which we saw search instructions in the notes. That evidence describes what related code looked for elsewhere. It cannot tell us whether anyone’s wallet was accessed through a forum.
+
+## The ten forums
+
+We use **First** for the outside address in Flashcam and **Second** for another address on the same domain. An arrow marks evidence of an earlier version. Roon’s earlier file survives in an archive. For Wiren Board, a reconstruction matched the recorded file length and hash. [Compare the two histories](supplement/themes.md#two-histories-and-a-shared-compiled-portion).
+
+| Forum | Script address | 28 Dec, 18:00–18:59 UTC |
+| --- | --- | --- |
+| Flashbots | First | No usable response |
+| Viki | First | Same file as 27 Dec |
+| GLPI | First | Same file as 27 Dec |
+| Roon | First → Second | Same file as 27 Dec |
+| Wiren Board | First → Second | No usable response |
+| Mudspike | Second | Old reference gone |
+| Failbetter Games | Second | Same file as 27 Dec |
+| Intervals | Second | Old reference gone |
+| SaddoBoxing | Second | Same file as 27 Dec |
+| Victorious in Prayer | Second | Same file as 27 Dec |
+
+Six forums served the same files at that check. Two homepages showed newer software without the old reference. Two yielded no usable page. These observations describe a single historical check. They cannot establish current safety or the extent of any cleanup.
+
+## What Intervals confirmed
+
+An API key lets software act with the permissions of an account. Intervals attributed its incident to a [Discourse flaw](https://github.com/discourse/discourse/security/advisories/GHSA-6xwm-rw64-6mhg) that could give an eligible member a key with an administrator’s permissions. An administrator can change the theme, which controls what a browser loads when it opens a forum page.
+
+The operator reported that the first key appeared on 26 December at 14:15:13. A second key with administrator permissions followed at 14:18:55. Someone used it to create a theme component at 14:24:32. The component went live two seconds later. The operator reported removing it on 28 December at 16:25:00. We have permission to cite the [timeline](supplement/tables/intervals-timeline.csv). We did not inspect the logs.
+
+The [directory comparison](supplement/accounts.md) gives three public username spellings in aggregate. A name can recur across sites without identifying the person who made a change. We have not established the entry point for the other nine forums.
+
+[Why the gaps between changes matter](methodology.md#what-two-71-second-gaps-can-tell-us) · [What other operators reported](supplement/disclosure.md) · [Which explanations remain open](supplement/README.md#three-explanations-we-tested)
+
+## Beyond the forums
+
+We compared [61 historical scans on 54 other hostnames](supplement/scans.md). A scan of Vietnam’s National Border Committee portal recorded a different opening file alongside three files that also appeared together in 13 scans of 12 other hostnames. The portal’s hidden page differed from the one reported by Intervals. These observations cannot establish government targeting, a breach at every site or a single attacker.
+
+## Reader guidance
+
+- On an iPhone, go to **Settings → General → Software Update** and [install the latest available update](https://support.apple.com/en-us/118575). An update cannot tell you what happened during an earlier visit.
+- If you visited Intervals between 14:24 UTC on 26 December and 16:25 UTC on 28 December, including while signed out, [read the operator’s warning](https://forum.intervals.icu/t/security-incident-on-the-intervals-icu-forum-26-28-december/134554).
+- If you see unfamiliar wallet activity, use the [official wallet guidance](SOURCES.md) for your app. Keep recovery words and private keys to yourself. Nobody needs them to check this research.
+- Forum operators can [review the advisory](https://github.com/discourse/discourse/security/advisories/GHSA-6xwm-rw64-6mhg), [check current releases](https://releases.discourse.org/) and [compare their own records privately](supplement/disclosure.md#what-would-change-the-findings). Avoid posting logs or personal information publicly.
+
+[Evidence register](supplement/README.md) · [Methods](methodology.md) · [Run the verifier](analysis/README.md) · [Redactions](../../REDACTIONS.md) · [Edition history](CHANGELOG.md)

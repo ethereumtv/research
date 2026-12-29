@@ -1,0 +1,7 @@
+day,reports_per_host,page_one,page_two,opener_matches,next_file_one,next_file_two,repeat_gap_seconds,hosts
+2026-12-26,1,0,1,1,1,1,na,4
+2026-12-26,1,1,0,1,1,1,na,1
+2026-12-26,2,0,2,2,2,2,1,1
+2026-12-28,1,0,1,1,1,1,na,3
+2026-12-28,1,1,0,1,1,1,na,2
+2026-12-28,2,1,1,2,2,2,156,1

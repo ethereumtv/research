@@ -1,0 +1,9 @@
+sample,reported_members,readable,october_readable,october_matches,other_readable,other_matches
+initial,Below_1000,322,25,0,297,0
+initial,1000_to_9999,493,28,3,465,0
+initial,10000_to_99999,254,11,4,243,0
+initial,100000_or_more,40,4,1,36,0
+rechecked,Below_1000,461,25,0,436,0
+rechecked,1000_to_9999,693,28,3,665,0
+rechecked,10000_to_99999,411,11,4,400,0
+rechecked,100000_or_more,89,4,1,85,0

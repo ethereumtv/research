@@ -1,0 +1,5 @@
+host,relation_count,country_changed,frame_changed,beacon_changed,tracker_changed,request_changed,status_changed,control_changed
+same,1,1,1,1,0,0,0,0
+same,2,1,0,0,0,0,0,0
+different,1,1,0,0,0,0,0,0
+different,1,0,0,0,0,0,0,0

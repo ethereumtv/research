@@ -1,0 +1,4 @@
+rule,forums,with_script,both,without_script,name_without_script
+three_spellings,70,9,8,61,4
+exact_only,70,9,6,61,3
+upper_half_members,35,9,8,26,4

@@ -1,0 +1,5 @@
+group,sites,all_123_values,switch_on,switch_only,on_other_changes_no_provider,on_provider_fields,off_provider_fields
+changed,5,5,5,5,0,0,0
+other_matches,4,4,2,0,1,1,0
+family_control,73,73,13,6,2,5,1
+mixed_control,321,321,98,69,17,12,8

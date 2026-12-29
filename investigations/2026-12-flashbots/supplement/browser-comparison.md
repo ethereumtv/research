@@ -1,6 +1,8 @@
 [Case](../README.md) · [Scan comparison](scans.md) · [Hostnames and counts](tables/observed-page-hosts.csv)
 
-# Three files matched across five other sites
+# Three files matched in five scans from the original sample
+
+A [follow-up](late-archive.md) found the same three files together in a sixth archived scan on another hostname. The five counted below belong to the original 61 reports.
 
 Intervals reported the SHA-256 values of a hidden web page and two scripts stored by a browser during the incident. We already had all three fingerprints in archived public scans. We checked whether they occurred **together in the same scan**.
 

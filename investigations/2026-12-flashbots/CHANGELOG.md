@@ -2,6 +2,13 @@
 
 # Research editions
 
+## 29 December 2026, update 2
+
+**Archive follow-up** · `flashbots-2026-12-29-update-2`
+
+- Our [separate comparison](supplement/late-archive.md) resolved two of the six archive leads mentioned in update 1. One new report matched all three Intervals fingerprints. Both added a distinct hostname.
+- One more [grouped table](supplement/tables/late-archive.csv) brings the total to 43. The 54-name list, its registration analysis and the forum status check retain their original scope.
+
 ## 29 December 2026, update 1
 
 **Second public edition** · `flashbots-2026-12-29-update-1`

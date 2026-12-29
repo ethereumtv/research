@@ -466,7 +466,7 @@ def check_followup():
     check(total([r for r in attempts if r["group"] != "precautionary"], "organizations") == 10,
           "Ten direct organizations")
     check(len(list((CASE / "evidence").glob("*.csv"))) == 16 and
-          len(list((CASE / "supplement" / "tables").glob("*.csv"))) == 26, "Table inventory")
+          len(list((CASE / "supplement" / "tables").glob("*.csv"))) == 27, "Table inventory")
     print("Earlier comparison of 14 reports on 12 hostnames across two days. Six listed apps, one separate routine.")
     print("Ten organizations plus five precautions. Three reported failures and three alternate routes.")
 
@@ -723,6 +723,24 @@ def check_grouping():
     print("Three of five domain groups also showed a second document. 23 of 26 names had earlier archives.")
 
 
+def check_late_archive():
+    """Recount the separate six-report window without joining on names or dates alone."""
+    rows = companion("late-archive")
+    fields = ("reports first_opener second_opener document_1 document_2 "
+              "later_script_1 later_script_2 additional_confirmed_hostnames")
+    check(list(rows[0]) == ["utc_day"] + fields.split(), "Late archive columns")
+    expected = Counter([("2026-12-28", (1, 0, 1, 1, 0, 1, 1, 1)),
+                        ("2026-12-28", (1, 0, 1, 0, 1, 1, 1, 1)),
+                        ("2026-12-29", (4, 0, 0, 0, 0, 0, 0, 0))])
+    check(Counter((r["utc_day"], numbers(r, fields)) for r in rows) == expected, "Late file patterns")
+    check(totals(rows, fields) == (6, 0, 2, 1, 1, 2, 2, 2), "Late response counts")
+    initial = companion("observed-page-hosts")
+    early = total([r for r in initial if r["both_later_scripts"] == r["scan_count"]], "document_1")
+    check(early == 5 and early + total(rows, "document_1") == 6 and
+          len(initial) + total(rows, "additional_confirmed_hostnames") == 56, "Two comparison periods")
+    print("Six further reports, two additional hostnames, one further three-file match. Four unresolved.")
+
+
 def main():
     verify_files()
     forum()
@@ -738,6 +756,7 @@ def main():
     check_intervals()
     check_update()
     check_grouping()
+    check_late_archive()
     print("Checks passed for the edition files and arithmetic. Source captures are not included.")
 
 

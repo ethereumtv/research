@@ -4,6 +4,8 @@
 
 A scan records one visit by a scanner. The scanner can load a file that a later visitor never sees. A fingerprint can tell us that two recorded responses had the same bytes. It cannot tell us what ran on a particular phone.
 
+A [follow-up on six later records](late-archive.md) brought the minimum to 56 other hostnames. We keep the original sample and all its denominators below.
+
 ## Beyond the ten forums
 
 We checked the [54 historical page names](tables/observed-page-hosts.csv) through 18:32:46 UTC on 28 December. The 55 names in the retained selection contained one Wiren Board alias. Its scan did register a request to the domain. The request failed. We count that report only in the forum work. Removing it leaves 61 reports on 54 other hostnames. These are final page names after any redirects. The broken dots help prevent accidental navigation.

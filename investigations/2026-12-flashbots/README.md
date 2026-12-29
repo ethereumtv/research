@@ -17,7 +17,7 @@ We requested the outside file separately. The response told a browser to open a 
 1. **What kind of device does the browser report?** Intervals described a hidden page that could load tracking code on a computer or a phone. It requested an extra file, called a loader, only when the browser identified itself as an iPhone. A computer could therefore record the page and tracking files without ever requesting the loader.
 2. **Which iOS version is it running?** In related attacks, a loader could check the software version to choose an exploit. We have no verified copy of that loader from Intervals. We cannot say which versions, if any, received an exploit there.
 
-Intervals reported that the code it recovered targeted iPhones across browsers. [Three file fingerprints](supplement/browser-comparison.md) connected its partial record to five scans elsewhere. The match stops before any exploit.
+Intervals reported that the code it recovered targeted iPhones across browsers. [Three file fingerprints](supplement/browser-comparison.md) connected its partial record to five scans in the original sample and [one more](supplement/late-archive.md) in a later check. The match stops before any exploit.
 
 [Our wallet comparison](supplement/tables/wallet-apps.csv) distinguishes apps named in separate research from apps for which we saw search instructions in the notes. That evidence describes what related code looked for elsewhere. It cannot tell us whether anyone’s wallet was accessed through a forum.
 
@@ -61,6 +61,8 @@ The [directory comparison](supplement/accounts.md) gives three public username s
 We compared [61 historical scans on 54 other hostnames](supplement/scans.md). A scan of Vietnam’s National Border Committee portal recorded a different opening file alongside three files that also appeared together in 13 scans of 12 other hostnames. The portal’s hidden page differed from the one reported by Intervals. These observations cannot establish government targeting, a breach at every site or a single attacker.
 
 Three of the five domain names in the Intervals cache comparison also showed a second hidden page in separate scans. Only one had both on the same hostname. The other two involved different hostnames under the same name. [How we grouped them](supplement/scans.md#a-second-page-in-three-of-the-five-groups) · [Registration dates and older archives](supplement/scans.md#what-the-registration-dates-add)
+
+A [separate follow-up](supplement/late-archive.md) identified two further hostnames after the cutoff, bringing the minimum to **56 other hostnames**. One had a sixth match to all three fingerprints reported by Intervals. The 54-name table and the registration analysis still describe the original sample.
 
 ## Reader guidance
 

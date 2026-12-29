@@ -1,0 +1,4 @@
+utc_day,reports,first_opener,second_opener,document_1,document_2,later_script_1,later_script_2,additional_confirmed_hostnames
+2026-12-28,1,0,1,1,0,1,1,1
+2026-12-28,1,0,1,0,1,1,1,1
+2026-12-29,4,0,0,0,0,0,0,0

@@ -10,6 +10,8 @@ One operator, [Intervals.icu](https://forum.intervals.icu/t/security-incident-on
 
 **[29 December update](investigations/2026-12-flashbots/supplement/forum-update-29.md)** · Four forums had changed files pointing to the same third address. A fifth served the previous file. Four public homepages showed no matching reference and one connection timed out. [Compare one saved file offline](investigations/2026-12-flashbots/analysis/README.md#compare-one-saved-forum-file).
 
+**[Archive follow-up](investigations/2026-12-flashbots/supplement/late-archive.md)** · Two later scans add two distinct hostnames to the original 54. One also matches all three files reported by Intervals, bringing the comparison to six scans on six hostnames.
+
 **Visited on an iPhone?** [Start with the guidance for readers](investigations/2026-12-flashbots/README.md#reader-guidance). You can review this evidence without visiting an affected site, running captured code or connecting a wallet.
 
 ## Explore the investigation
@@ -20,7 +22,7 @@ One operator, [Intervals.icu](https://forum.intervals.icu/t/security-incident-on
 | Could the code reach someone reading another discussion? | [The Flashbots file](investigations/2026-12-flashbots/supplement/themes.md#the-file-that-started-the-investigation) and [the two device checks](investigations/2026-12-flashbots/README.md#two-device-checks) |
 | Did the same thing happen on all ten forums? | [Roon and Wiren Board](investigations/2026-12-flashbots/supplement/themes.md#two-histories-and-a-shared-compiled-portion), [account comparison](investigations/2026-12-flashbots/supplement/accounts.md) and [alternative explanations](investigations/2026-12-flashbots/supplement/README.md#three-explanations-we-tested) |
 | How far did the trail extend? | [61 historical scans on 54 other hostnames](investigations/2026-12-flashbots/supplement/scans.md), including a government portal |
-| What can I verify myself? | [16 evidence tables](investigations/2026-12-flashbots/evidence/README.md), [26 companion tables](investigations/2026-12-flashbots/supplement/tables/README.md) and [the methods](investigations/2026-12-flashbots/methodology.md) |
+| What can I verify myself? | [16 evidence tables](investigations/2026-12-flashbots/evidence/README.md), [27 companion tables](investigations/2026-12-flashbots/supplement/tables/README.md) and [the methods](investigations/2026-12-flashbots/methodology.md) |
 | Who reported what? | [Earlier research](investigations/2026-12-flashbots/SOURCES.md), [outreach and responses](investigations/2026-12-flashbots/supplement/disclosure.md) and [edition history](investigations/2026-12-flashbots/CHANGELOG.md) |
 
 ## Verify the files offline
@@ -33,4 +35,4 @@ python3 -IB investigations/2026-12-flashbots/analysis/verify.py
 
 The [checker](investigations/2026-12-flashbots/analysis/README.md) uses the Python standard library. It checks the files against two SHA-256 manifests and recalculates the published counts. It cannot authenticate withheld records. See [what we left out](REDACTIONS.md) and [how we report](METHODOLOGY.md).
 
-Cite **Ethereum TV Research**, the case title and the tag `flashbots-2026-12-29-update-1`. [Reporting and data licence](LICENSE) · [Software licence](investigations/2026-12-flashbots/analysis/LICENSE) · [Corrections and sensitive reports](SECURITY.md)
+Cite **Ethereum TV Research**, the case title and the tag `flashbots-2026-12-29-update-2`. [Reporting and data licence](LICENSE) · [Software licence](investigations/2026-12-flashbots/analysis/LICENSE) · [Corrections and sensitive reports](SECURITY.md)

@@ -1,6 +1,6 @@
 [Evidence register](../README.md) · [Original 16 tables](../../evidence/README.md) · [Checker](../../analysis/README.md)
 
-# Dictionary for the 26 companion tables
+# Dictionary for the 27 companion tables
 
 All CSVs have a header, comma separators and UTF-8 compatible text. Read label columns as text. Dates use UTC. File lengths are bytes, counts are integers and timing gaps are seconds. A missing measurement is marked `unknown` or `na`. A zero is a recorded count under that comparison. It cannot certify absence at other times.
 
@@ -8,6 +8,7 @@ All CSVs have a header, comma separators and UTF-8 compatible text. Read label c
 
 | Table | What a row represents |
 | --- | --- |
+| [late-archive](late-archive.csv) | One UTC day and pattern of matches in six additional records. Each file column counts reports matching that fingerprint. A zero in the final column means no additional hostname was counted under this rule. The original 54 names and these extra observations have separate cutoffs. |
 | [forum-status](forum-status.csv) | One of ten forums on two dates. A missing reference means no match on the signed-out homepage checked. A timeout is a separate outcome. |
 | [file-fingerprints](file-fingerprints.csv) | One of seven uncompressed responses on 29 December. Viki has two. The first digest and length cover the full file. The second pair exclude the source-map comment and the line feed immediately before it. The UTC date is the file’s reported HTTP modification time. The two other files are included for comparison. |
 | [address-comparison](address-comparison.csv) | One distinct outside address and a corresponding compiled portion found on the nine later forums. Address digests cover the decoded address alone. Code digests cover the compiled bytes before the trailing note. Flashcam has a separate format. |

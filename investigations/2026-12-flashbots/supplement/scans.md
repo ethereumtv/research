@@ -67,3 +67,32 @@ See the [two device questions](../methodology.md#why-a-laptop-and-an-iphone-coul
 - The 14 second-address reports above and the 56-document comparison have their own inclusion rules. The totals do not give a count of infections, campaigns or distinct victims.
 
 The [original table of frame versions](../evidence/frame-versions.csv) demonstrates why a single exact fingerprint can miss a related version. A missing match cannot establish that an entire service shut down.
+
+## A second page in three of the five groups
+
+We revisited the [five matches to the Intervals cache](browser-comparison.md) with a different question. Would looking for that one hidden page miss records that shared the same two later scripts?
+
+We took the 18 reports that matched the second opening file. All 18 contained the two later scripts. The 16 final hostnames represented 13 registered domain names when we combined mobile and www names under the same .com or .net name.
+
+| Hidden pages seen in the group | Domain names |
+| --- | ---: |
+| Only the page reported by Intervals | 2 |
+| Only the other page | 8 |
+| Both pages in separate reports | 3 |
+
+Five groups had at least one match to the Intervals page. **Three of those five also had a report with a different page.** In one case the same hostname showed both pages in two scans about 156 seconds apart. In the other two, one version appeared on the mobile hostname and the other on the www hostname on the same UTC day.
+
+Only four groups had more than one report. We cannot infer how often pages changed or whether the choice depended on device, timing, hostname or another factor. A mobile hostname does not identify the device used by a scanner. The comparisons are a reason to preserve multiple copies. A search for the Intervals page alone would miss 13 of these 18 reports even though all 18 shared the two later scripts.
+
+## What the registration dates add
+
+The 54 [page hostnames](tables/observed-page-hosts.csv) include a Vietnamese government portal. The remaining 53 represent 48 registered domains. We grouped only the .com and .net names in this sample. Of those 48, 38 had a registration date in 2026. We compared those dates with the [reported change to the daily release of expired names](https://domainnamewire.com/2026/09/09/verisign-changes-drop-time-for-com-and-net-domains/) and older Internet Archive records.
+
+| Registration period | Names | First release hour, UTC | Registered in that hour | Of those, archived before 2026 |
+| --- | ---: | --- | ---: | ---: |
+| January through September | 18 | 18:00–18:59 | 13 | 12 |
+| October through the review | 20 | 12:00–12:59 | 13 | 11 |
+
+**At least 23 of the 26 names registered during the first release hour already had an archive record before 2026.** Seven of the other 12 also did. That gives 30 of 38 in all. No name in the first period fell in the noon hour and none in the second fell in the 18:00 hour. The [grouped table](tables/registration-windows.csv) gives the counts. A missing earlier capture does not show that a name was new.
+
+The timing is consistent with reuse of expired names. A registration record and a prior capture do not prove an expiry, a change of owner or deliberate acquisition by an attacker. We chose the comparison after seeing the records. These results cannot tell us whether the businesses once associated with these names had any involvement. The registration comparison uses the original scan sample and adds no new websites.

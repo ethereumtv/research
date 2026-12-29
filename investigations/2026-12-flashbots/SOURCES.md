@@ -14,6 +14,11 @@ In separate correspondence the operator identified the specific advisory below. 
 
 The [three-file comparison](supplement/browser-comparison.md) combines a separate operator report with historical public scans already in our records. We had the archived file hashes before receiving the comparison. The operator’s report is the source for what the browser stored.
 
+## The additional comparisons
+
+- The [29 December update](supplement/forum-update-29.md) uses our saved homepage and file observations. Roon Community, “URL:Phishing link?”, post 19 on 28 December, reported removal and an ongoing investigation. We omit links to affected discussions. The [Flashbots status page](https://status.flashbots.net/) covered Protect and did not establish the status of the forum.
+- [Domain Name Wire](https://domainnamewire.com/2026/09/09/verisign-changes-drop-time-for-com-and-net-domains/) reported the change in the daily release window for .com and .net domains. The [grouped comparison](supplement/scans.md#what-the-registration-dates-add) uses our saved registration records and earlier Internet Archive capture dates.
+
 ## The domain and the Vietnam comparison
 
 The [Vietnam News Agency](https://en.vietnamplus.vn/website-on-territorial-borders-opens-post14944.vnp) reported the launch of the National Border Committee’s website by name in 2009. We used it to identify the public portal. The article makes no claim about this incident. Our [comparison](supplement/scans.md) uses archived third-party scan records and content fingerprints for the December evidence.

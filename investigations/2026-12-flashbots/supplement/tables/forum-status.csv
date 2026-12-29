@@ -1,0 +1,11 @@
+forum,28_dec_2026,29_dec_2026,related_code_29_dec,observation
+SaddoBoxing,Same file as 27 Dec,Related code updated,Yes,New shared block points to a different path on the same domain
+Failbetter Games,Same file as 27 Dec,Related code updated,Yes,New shared block points to a different path on the same domain
+Victorious in Prayer,Same file as 27 Dec,Related code updated,Yes,New shared block points to a different path on the same domain
+Viki,Same file as 27 Dec,Related code updated,Yes,New shared block points to a different path on the same domain
+GLPI,Same file as 27 Dec,Same file as 28 Dec,Yes,Entire 770-byte response matched
+Intervals,Previous reference absent,No matching reference observed,No match observed,Earlier reference absent
+Mudspike,Previous reference absent,No matching reference observed,No match observed,Earlier reference absent
+Roon,Same file as 27 Dec,No matching reference observed,No match observed,One remaining theme file matched a separate earlier file
+Wiren Board,Connection refused,No matching reference observed,No match observed,Forum page with topics returned HTTP 200. Earlier reference absent
+Flashbots,Timeout,Timeout,Not checked,No HTTP response

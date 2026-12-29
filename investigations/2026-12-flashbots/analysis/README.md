@@ -15,7 +15,20 @@ The program reads local files using the standard library. It does not import dow
 1. **Contents.** Every regular file except the root Git metadata and the root checksum file must appear in the root manifest. The nested manifest covers the case. Unexpected extra files, changed bytes, missing files and symbolic links fail the check. Run it on a clean copy before adding personal notes.
 2. **Original comparisons.** The checker recalculates the forum counts, block sizes, archive measurements, all 128 one-report-per-domain selections and the time and location controls.
 3. **Additional comparisons.** It checks the archive totals, file-length conventions, distinct histories, sample denominators, directory controls, grouped scans, wallet categories and outreach totals. It verifies that the two Wiren Board rows share a single earlier observation, checks the earlier timestamp and the change in UTC calendar date for each forum and compares the two distinct forums with the historical count in the core table.
-4. **Integrity versus attribution.** The matching values are expected results for this edition. A passing run shows that the files agree with the included digests and that the tables are internally consistent. It does not authenticate the original capture or establish who made a change. Check the source of the package before relying on its manifest or running any code.
+4. **Follow-up.** It checks the ten two-day records, seven file responses, three distinct address hashes, the 149-second spread, six pairs of changed files and the new date and domain groups.
+5. **Integrity versus attribution.** The matching values are expected results for this edition. A passing run shows that the files agree with the included digests and that the tables are internally consistent. It does not authenticate the original capture or establish who made a change. Check the source of the package before relying on its manifest or running any code.
+
+## Compare one saved forum file
+
+Run the edition checker above first. From the same directory, pass a copy of one uncompressed, unmodified response you already hold to [compare_saved.py](compare_saved.py). Keep the copy outside the checkout so it stays private and the edition checker sees only published files. The example uses a file in the parent directory.
+
+```sh
+python3 -IB investigations/2026-12-flashbots/analysis/compare_saved.py < ../saved-response.bin
+```
+
+The program reads at most 1 MiB plus one byte from standard input. It never executes, uploads, writes or prints the input. It compares the [whole responses](../supplement/tables/file-fingerprints.csv) for the five related files on 29 December, [Flashcam](../supplement/tables/fingerprints.csv) and [three compiled blocks](../supplement/tables/address-comparison.csv). For the block comparison only, it also recognizes a single trailing source-map note with the observed line break. It does not read the file named by that note. These fingerprints identify the forum-side files only.
+
+An exact match exits with status 1 and warrants a review of your preserved records. No match exits with 0 and tells you only that this narrow check found no match. Empty input, oversize input, usage or comparison errors exit with 2. A bundled, modified or differently encoded file may not match. Do not fetch a sample or upload logs to perform this check.
 
 ## Calculations you can repeat by hand
 
@@ -31,4 +44,4 @@ The program reads local files using the standard library. It does not import dow
 
 To compare a static file you already hold, use its byte count and SHA-256 value against the [fingerprint definitions](../supplement/tables/README.md). There is no reason to visit a forum, request an outside resource, submit a site to a scanner or execute a captured file.
 
-The [MIT licence](LICENSE) covers the verification program. [Rights for the reporting and illustrations](../../../LICENSE) are separate.
+The [MIT licence](LICENSE) covers both programs. [Rights for the reporting and illustrations](../../../LICENSE) are separate.

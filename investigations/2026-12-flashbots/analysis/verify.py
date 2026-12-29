@@ -466,7 +466,7 @@ def check_followup():
     check(total([r for r in attempts if r["group"] != "precautionary"], "organizations") == 10,
           "Ten direct organizations")
     check(len(list((CASE / "evidence").glob("*.csv"))) == 16 and
-          len(list((CASE / "supplement" / "tables").glob("*.csv"))) == 22, "Table inventory")
+          len(list((CASE / "supplement" / "tables").glob("*.csv"))) == 26, "Table inventory")
     print("Earlier comparison of 14 reports on 12 hostnames across two days. Six listed apps, one separate routine.")
     print("Ten organizations plus five precautions. Three reported failures and three alternate routes.")
 
@@ -632,6 +632,97 @@ def check_intervals():
     print("Both endpoints agree with the minute precision of the public announcement.")
 
 
+def check_update():
+    """Compare dated evidence, keeping missing pages and unmatched pages separate."""
+    status = companion("forum-status")
+    old = {r["forum"]: r for r in companion("archive-pairs")}
+    current = {r["forum"]: r for r in status}
+    changed = ("SaddoBoxing", "Failbetter Games", "Victorious in Prayer", "Viki")
+    absent = {"Roon", "Wiren Board", "Mudspike", "Intervals"}
+    check(len(status) == 10 and set(current) == set(old) | {"Flashbots"}, "Ten forums")
+    for name, row in current.items():
+        before = {"Wiren Board": "Connection refused", "Flashbots": "Timeout",
+                  "Intervals": "Previous reference absent", "Mudspike": "Previous reference absent"}
+        check(row["28_dec_2026"] == before.get(name, "Same file as 27 Dec"), "Earlier comparison")
+        result = ("Timeout", "Not checked")
+        if name in changed:
+            result = ("Related code updated", "Yes")
+        elif name == "GLPI":
+            result = ("Same file as 28 Dec", "Yes")
+        elif name in absent:
+            result = ("No matching reference observed", "No match observed")
+        check((row["29_dec_2026"], row["related_code_29_dec"]) == result, "Current comparison")
+    addresses = companion("address-comparison")
+    previous = {r["object"]: r["sha256"] for r in companion("fingerprints")}
+    check([r["comparison"].split()[0] for r in addresses] == ["First", "Second", "Third"] and
+          [int(r["compiled_portion_bytes"]) for r in addresses] == [675, 706, 708], "Address order")
+    codes = [r["compiled_portion_sha256"] for r in addresses]
+    check(codes == [previous["first_compiled"], previous["second_compiled"],
+                    "b1107521e23305abb594b9b63ef2fb57f5a01071db22c10177a25a595dc51137"], "Code identity")
+    hashes = {r["address_sha256"] for r in addresses}
+    check(len(hashes) == 3 and all(re.fullmatch("[0-9a-f]{64}", x) for x in hashes), "Address digests")
+    files = companion("file-fingerprints")
+    check(len(files) == len({r["response_sha256"] for r in files}) == 7, "Distinct file responses")
+    for r in files:
+        check(all(re.fullmatch("[0-9a-f]{64}", r[c]) for c in
+                  ("response_sha256", "code_sha256_before_trailing_note")), "File digest format")
+        check(int(r["response_bytes"]) > int(r["code_bytes_before_trailing_note"]) > 0, "File size")
+    controls = [r for r in files if r["finding"] == "Other file also present on 28 Dec"]
+    check(sorted((r["forum"], int(r["response_bytes"])) for r in controls) == [("Roon", 400), ("Viki", 6104)]
+          and all(r["code_sha256_before_trailing_note"] not in codes for r in controls), "Other files")
+    same = [r for r in files if r["finding"] == "Exact historical match"]
+    check(len(same) == 1 and same[0]["forum"] == "GLPI" and same[0]["code_sha256_before_trailing_note"] == codes[0]
+          and numbers(same[0], "response_bytes code_bytes_before_trailing_note") == (770, 675), "GLPI")
+    new = sorted((r for r in files if r["finding"] == "New shared block"), key=lambda r: r["http_last_modified_utc"])
+    check(tuple(r["forum"] for r in new) == changed, "Four changed files")
+    times = [stamp(r["http_last_modified_utc"]) for r in new]
+    check([r["http_last_modified_utc"] for r in new] == ["2026-12-29T" + t + "Z" for t in
+          ("07:06:37", "07:07:55", "07:08:34", "07:09:06")] and
+          [(b-a).total_seconds() for a, b in zip(times, times[1:])] == [78, 39, 32], "Modification headers")
+    for row in new:
+        earlier = old[row["forum"]]
+        check(row["code_sha256_before_trailing_note"] == codes[2] and
+              row["code_bytes_before_trailing_note"] == "708", "New compiled portion")
+        check(int(row["response_bytes"]) - int(earlier["response_bytes"]) ==
+              (2 if earlier["address"] == "second" else 33), "Size changes")
+    pairs = list(itertools.combinations(new, 2))
+    check(len(pairs) == 6 and all(a["response_sha256"] != b["response_sha256"] and
+          a["code_sha256_before_trailing_note"] == b["code_sha256_before_trailing_note"]
+          for a, b in pairs), "Whole-file and code-only comparison")
+    print("29 December. Five related files, four unmatched homepages, one timeout. Six pairs share code.")
+
+
+def check_grouping():
+    """Group only the archived .com and .net rows in this fixed sample."""
+    domains = {}
+    for r in companion("observed-page-hosts"):
+        labels = r["page_hostname_defanged"].split("[.]")
+        if labels[-2:] == ["gov", "vn"]:
+            continue
+        check(labels[-1] in ("com", "net") and (len(labels) == 2 or
+              (len(labels) == 3 and labels[0] in ("www", "m"))), "Unexpected hostname grouping")
+        domains.setdefault(tuple(labels[-2:]), []).append(r)
+    check(len(domains) == 48, "Registration groups")
+    groups = [rows for rows in domains.values() if total(rows, "second_opener")]
+    check(len(groups) == 13 and all(total(g, "scan_count") == total(g, "second_opener") ==
+          total(g, "both_later_scripts") for g in groups), "Second opener groups")
+    repeated = [g for g in groups if total(g, "scan_count") > 1]
+    varied = [g for g in repeated if total(g, "document_1") and total(g, "document_2")]
+    check(sum(bool(total(g, "document_1")) for g in groups) == 5 and
+          sum(bool(total(g, "document_2")) for g in groups) == 11, "Distinct document groups")
+    check(len(repeated) == 4 and sorted(map(len, varied)) == [1, 2, 2] and
+          all(len({r[c] for r in g for c in ("first_day_dec_utc", "last_day_dec_utc")}) == 1
+              for g in repeated), "Same-day changes in archived files")
+    windows = companion("registration-windows")
+    fields = "names hour_18_utc hour_12_utc other_hours archived_before_2026 archived_before_2026_in_release_hour"
+    check([numbers(r, fields) for r in windows] == [(18, 13, 0, 5, 16, 12), (20, 0, 13, 7, 14, 11)],
+          "Registration counts")
+    check([r["period_utc"] for r in windows] ==
+          ["2026-01-01_to_2026-09-30", "2026-10-01_to_2026-12-29"], "Registration periods")
+    check(totals(windows, fields) == (38, 13, 13, 12, 30, 23), "Registration overlap")
+    print("Three of five domain groups also showed a second document. 23 of 26 names had earlier archives.")
+
+
 def main():
     verify_files()
     forum()
@@ -645,6 +736,8 @@ def main():
     check_timing()
     check_historical_hosts()
     check_intervals()
+    check_update()
+    check_grouping()
     print("Checks passed for the edition files and arithmetic. Source captures are not included.")
 
 

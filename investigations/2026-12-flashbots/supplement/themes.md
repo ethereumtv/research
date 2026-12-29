@@ -2,6 +2,8 @@
 
 # How two versions appeared on the same forums
 
+The two addresses below describe the historical files through 28 December. The [29 December comparison](forum-update-29.md) records a third address on four forums.
+
 ## The file that started the investigation
 
 The Flashbots homepage, Latest, About and a discussion referenced the same add-on filename in a signed-out session on 23 December. A first recovery attempt could not locate the saved file. On 26 December we found the text in a retained project record. Its 1,465 bytes matched the SHA-256 recorded during the original investigation. That gives us one recovered source.

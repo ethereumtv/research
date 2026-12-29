@@ -8,12 +8,16 @@ The same hidden page could load a tracker on a laptop or an iPhone. Only if the 
 
 A visit, a request and a compromise are three different events. We could see what the saved pages referenced. We could compare several of the files they named. We have no record showing that a particular forum reader received an exploit.
 
-This register connects each finding in the [case overview](../README.md) to its supporting evidence. The original 16 tables and the 22 companion tables measure overlapping slices of the case. Adding their row counts would count some observations several times.
+This register connects each finding in the [case overview](../README.md) to its supporting evidence. The original 16 tables and the 26 companion tables measure overlapping slices of the case. Adding their row counts would count some observations several times.
 
 ## Follow a claim
 
 | Finding | What we checked | Where the evidence ends |
 | --- | --- | --- |
+| Five forums still served related code on 29 December | [Dated comparison](forum-update-29.md), [ten results](tables/forum-status.csv) and [seven files](tables/file-fingerprints.csv) | A homepage match or a missing reference cannot establish what ran on a phone or whether every page changed |
+| Four different files had the same code | [Three address fingerprints](tables/address-comparison.csv) and [the six pair comparisons](forum-update-29.md#four-new-files-one-set-of-instructions) | The timestamps describe copies. We did not request the third address |
+| Three groups had both hidden pages | [Group comparison](scans.md#a-second-page-in-three-of-the-five-groups) | Only one showed both on one hostname |
+| 23 of 26 registrations in the first release hour had earlier archives | [Date groups](tables/registration-windows.csv) and [interpretation](scans.md#what-the-registration-dates-add) | No proof of ownership, motive or involvement by a former business |
 | The Flashbots instruction could run beyond one discussion | [File recovery](themes.md#the-file-that-started-the-investigation), [fingerprints](tables/fingerprints.csv) and [four page references](../timeline.md) | One session. No record of a visitor executing it |
 | Flashcam appeared to be managed locally | [Stylesheet order](themes.md#what-the-archive-tells-us-about-flashcam), [inventory correction](themes.md#an-error-in-our-first-check) and [date controls](themes.md#could-we-date-the-first-change) | A configuration inference. The missing browser file leaves the first edit undated |
 | Eight survey matches became nine additional forums | [Two passes](../evidence/forum-survey.csv), [the separate GLPI lead](../evidence/forum-followup.csv) and [file comparisons](themes.md#what-connected-viki-and-glpi) | Reuse cannot establish which way a file travelled |

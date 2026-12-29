@@ -2,6 +2,14 @@
 
 # Research editions
 
+## 29 December 2026, update 1
+
+**Second public edition** · `flashbots-2026-12-29-update-1`
+
+- The [new check](supplement/forum-update-29.md) adds a third outside address, four changed files, one identical file, four unmatched homepages and one timeout. It preserves the first edition’s observations for 28 December. The 61-report sample has the same cutoff.
+- The [browser comparison](supplement/scans.md#a-second-page-in-three-of-the-five-groups) now distinguishes changes on one hostname from differences across hostnames. The [registration comparison](supplement/scans.md#what-the-registration-dates-add) covers pre-2026 archive records and two UTC windows.
+- Four new tables bring the count to 42. The [offline tools](analysis/README.md) check the grouped results and allow an operator to compare one saved response without disclosing it.
+
 ## 29 December 2026
 
 **First public edition** · `flashbots-2026-12-29`

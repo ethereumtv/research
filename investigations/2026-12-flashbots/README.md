@@ -2,7 +2,7 @@
 
 # We uncovered a trail from the Flashbots forum to iPhone exploit kits
 
-**Research edition · 29 December 2026**. All times are UTC. The last forum comparison was on 28 December between 18:00 and 18:59. Later operator information is identified separately.
+**Research edition · 29 December 2026**. All times are UTC. Updated with the [29 December forum comparison](supplement/forum-update-29.md). The separate 61-scan sample ends on 28 December.
 
 On 23 December we saved the names of the files referenced by four public pages of the Flashbots forum, where people discuss how Ethereum transactions reach the blockchain. We were signed out. A file called Flashcam appeared on all four, including the homepage.
 
@@ -23,22 +23,28 @@ Intervals reported that the code it recovered targeted iPhones across browsers. 
 
 ## The ten forums
 
-We use **First** for the outside address in Flashcam and **Second** for another address on the same domain. An arrow marks evidence of an earlier version. Roon’s earlier file survives in an archive. For Wiren Board, a reconstruction matched the recorded file length and hash. [Compare the two histories](supplement/themes.md#two-histories-and-a-shared-compiled-portion).
+On the evening of 28 December six forums served files matching the previous day’s copies. At midday on 29 December, five no longer listed the old filenames. **Four of those five had changed files pointing to the same third address.** Looking for the old names would have found only GLPI.
 
-| Forum | Script address | 28 Dec, 18:00–18:59 UTC |
+| Forum | 28 December | 29 December |
 | --- | --- | --- |
-| Flashbots | First | No usable response |
-| Viki | First | Same file as 27 Dec |
-| GLPI | First | Same file as 27 Dec |
-| Roon | First → Second | Same file as 27 Dec |
-| Wiren Board | First → Second | No usable response |
-| Mudspike | Second | Old reference gone |
-| Failbetter Games | Second | Same file as 27 Dec |
-| Intervals | Second | Old reference gone |
-| SaddoBoxing | Second | Same file as 27 Dec |
-| Victorious in Prayer | Second | Same file as 27 Dec |
+| SaddoBoxing | Second address | Third address |
+| Failbetter Games | Second address | Third address |
+| Victorious in Prayer | Second address | Third address |
+| Viki | First address | Third address |
+| GLPI | First address | Same file, first address |
+| Roon | Second address | No homepage match |
+| Intervals | No homepage match | No homepage match |
+| Mudspike | No homepage match | No homepage match |
+| Wiren Board | Connection refused | No homepage match |
+| Flashbots | Timed out | Timed out |
 
-Six forums served the same files at that check. Two homepages showed newer software without the old reference. Two yielded no usable page. These observations describe a single historical check. They cannot establish current safety or the extent of any cleanup.
+First is the address in Flashcam. Second and third are different paths on the same outside domain. [Roon and Wiren Board](supplement/themes.md#two-histories-and-a-shared-compiled-portion) had previously switched from the first to the second. Wiren Board refused our connection on 28 December and returned pages with discussions the next day. We do not know why the connection failed. Flashbots timed out on both days.
+
+All four changed files had different complete fingerprints. After excluding each file’s final source-map comment and the line break before it, all four shared the same 708 bytes. The file timestamps span two minutes and 29 seconds. They cannot establish exact edit times, common control or continued access.
+
+[What changed and how we checked](supplement/forum-update-29.md) · [Seven file fingerprints](supplement/tables/file-fingerprints.csv) · [Compare one saved file offline](analysis/README.md#compare-one-saved-forum-file)
+
+A missing reference describes the signed-out homepage we checked. It does not establish a full cleanup. We did not contact the third address and cannot say what it would have returned.
 
 ## What Intervals confirmed
 
@@ -53,6 +59,8 @@ The [directory comparison](supplement/accounts.md) gives three public username s
 ## Beyond the forums
 
 We compared [61 historical scans on 54 other hostnames](supplement/scans.md). A scan of Vietnam’s National Border Committee portal recorded a different opening file alongside three files that also appeared together in 13 scans of 12 other hostnames. The portal’s hidden page differed from the one reported by Intervals. These observations cannot establish government targeting, a breach at every site or a single attacker.
+
+Three of the five domain names in the Intervals cache comparison also showed a second hidden page in separate scans. Only one had both on the same hostname. The other two involved different hostnames under the same name. [How we grouped them](supplement/scans.md#a-second-page-in-three-of-the-five-groups) · [Registration dates and older archives](supplement/scans.md#what-the-registration-dates-add)
 
 ## Reader guidance
 

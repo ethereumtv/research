@@ -1,8 +1,17 @@
 [Evidence register](../README.md) · [Original 16 tables](../../evidence/README.md) · [Checker](../../analysis/README.md)
 
-# Dictionary for the 22 companion tables
+# Dictionary for the 26 companion tables
 
 All CSVs have a header, comma separators and UTF-8 compatible text. Read label columns as text. Dates use UTC. File lengths are bytes, counts are integers and timing gaps are seconds. A missing measurement is marked `unknown` or `na`. A zero is a recorded count under that comparison. It cannot certify absence at other times.
+
+## The 29 December comparisons
+
+| Table | What a row represents |
+| --- | --- |
+| [forum-status](forum-status.csv) | One of ten forums on two dates. A missing reference means no match on the signed-out homepage checked. A timeout is a separate outcome. |
+| [file-fingerprints](file-fingerprints.csv) | One of seven uncompressed responses on 29 December. Viki has two. The first digest and length cover the full file. The second pair exclude the source-map comment and the line feed immediately before it. The UTC date is the file’s reported HTTP modification time. The two other files are included for comparison. |
+| [address-comparison](address-comparison.csv) | One distinct outside address and a corresponding compiled portion found on the nine later forums. Address digests cover the decoded address alone. Code digests cover the compiled bytes before the trailing note. Flashcam has a separate format. |
+| [registration-windows](registration-windows.csv) | One period of 2026 registration dates, split at 1 October. Each hour includes minute 00 through minute 59 UTC. The last column counts names registered in the selected hour that also had an archive record before 2026. Registration time determines the hour, 18:00 in the first period and 12:00 in the second. Only the 38 names registered in 2026 enter this table. |
 
 ## What Intervals reported
 

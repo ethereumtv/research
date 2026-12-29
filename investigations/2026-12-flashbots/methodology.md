@@ -6,6 +6,14 @@ How did we connect the other forums to Flashbots? What could the forum file do? 
 
 This is a retrospective comparison. We had already seen the results when choosing some of the checks, including the time split below. We use counts and sensitivity checks to show how the answers depend on those choices.
 
+## The 29 December update
+
+For the [two-day comparison](supplement/forum-update-29.md), we started from the same ten names. We compared the earlier evening sample with the following midday sample in UTC. We recorded connection failures separately. For public homepages that responded, we checked the earlier filename and compared the first-party theme files referenced by those pages. We treated responses as bytes. We did not execute them, follow the third outside address, use a member account or test a vulnerability.
+
+We compared full SHA-256 values first. For the compiled portion, we removed the trailing source-map comment and its preceding line feed. The earlier and later byte counts in the [file comparison](supplement/tables/file-fingerprints.csv) can be checked against the earlier [archive pairs](supplement/tables/archive-pairs.csv). The unchanged 28 December files matched the corresponding 27 December records. The address-only difference comes from a separate comparison of two saved versions. The redacted tables cannot reconstruct that comparison.
+
+For the [scan groups](supplement/scans.md#a-second-page-in-three-of-the-five-groups), we removed the portal and grouped the remaining .com and .net hostnames under each registered name. We used the distinct mobile and www labels to distinguish an observation on the same hostname from one elsewhere under the same name. Our [registration calculation](supplement/scans.md#what-the-registration-dates-add) compares 2026 registration records with pre-2026 archive dates, counting one record per name. The public checker tests the arithmetic of the grouped date table. It cannot authenticate the registration records.
+
 ## What Intervals confirmed
 
 On 10 November Discourse published [a user API key advisory](https://github.com/discourse/discourse/security/advisories/GHSA-6xwm-rw64-6mhg). The advisory covers signed-in members allowed to create user API keys. On open-registration forums, the default includes members at Trust Level 0. Eligibility depends on the settings in effect at the time. The advisory explains the flaw. It names none of the forums in this investigation.

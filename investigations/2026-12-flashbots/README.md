@@ -4,6 +4,8 @@
 
 **Research edition · 29 December 2026**. All times are UTC. Updated with the [29 December forum comparison](supplement/forum-update-29.md). The separate 61-scan sample ends on 28 December.
 
+**[31 December update](supplement/operator-report-30.md)** · A Discourse administrator reported a malicious theme component returning after removal. We matched both script addresses in a screenshot of the edit to the first two addresses in our earlier records. Discourse staff explained why reviewing administrator API keys alone can miss an unauthorized app. The original counts are unchanged.
+
 On 23 December we saved the names of the files referenced by four public pages of the Flashbots forum, where people discuss how Ethereum transactions reach the blockchain. We were signed out. A file called Flashcam appeared on all four, including the homepage.
 
 Inside the file, one instruction checked which discussion you were reading before changing its title. A second instruction could ask an outside site for code on any of those pages. It skipped the discussion check. Reading the homepage could be enough to trigger a request.

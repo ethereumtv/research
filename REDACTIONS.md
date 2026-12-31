@@ -26,6 +26,8 @@ We cite the [Intervals.icu public warning](https://forum.intervals.icu/t/securit
 
 The three [file hashes](investigations/2026-12-flashbots/supplement/browser-comparison.md) used for the browser comparison were already present in historical public scan records. They identify shared web files. We withheld the cache contents, the precise visit time and the identity and device information of the person who supplied the comparison.
 
+Our [31 December comparison](investigations/2026-12-flashbots/supplement/operator-report-30.md) cites a public discussion on Discourse Meta. We did not copy the screenshots, identify the installation, link to profiles or publish the addresses shown in the edit. The two address fingerprints were already public in our 29 December table.
+
 The [29 December tables](investigations/2026-12-flashbots/supplement/forum-update-29.md) give the time each server reported for a file and fingerprints of seven responses. We omit individual visit times, actual outside paths, theme asset names, browser data, complete comments and executable content. The [registration counts](investigations/2026-12-flashbots/supplement/tables/registration-windows.csv) use aggregate windows, without registrant details.
 
 External reference links lead to publications, official guidance, public source code and documentation. Those publishers control their own pages. The tables, illustrations and verification program work offline.

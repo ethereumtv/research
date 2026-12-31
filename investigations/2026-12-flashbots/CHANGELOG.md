@@ -2,6 +2,13 @@
 
 # Research editions
 
+## 31 December 2026
+
+**Public operator report** · `flashbots-2026-12-31`
+
+- Added an [offline comparison](supplement/operator-report-30.md) of two script addresses shown in a public report with our 29 December fingerprints. The order matches the change we traced at Roon and Wiren Board.
+- Documented what the administrator reported, how Discourse assessed it and where staff can check for unauthorized apps. None of the 43 evidence tables changed. The ten-forum comparison remains dated 29 December.
+
 ## 29 December 2026, update 2
 
 **Archive follow-up** · `flashbots-2026-12-29-update-2`

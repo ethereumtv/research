@@ -14,6 +14,7 @@ This register connects each finding in the [case overview](../README.md) to its 
 
 | Finding | What we checked | Where the evidence ends |
 | --- | --- | --- |
+| Two script addresses in a public report match our earlier records in order | [31 December comparison](operator-report-30.md) and [address fingerprints](tables/address-comparison.csv) | The screenshot identifies the addresses. It cannot establish who made the edit, how the component returned or what reached a visitor. |
 | Two additional hostnames and a sixth three-file match | [Separate archive check](late-archive.md) and [three groups of reports](tables/late-archive.csv) | Four other records remain unresolved. No new exploit or victim established |
 | Five forums still served related code on 29 December | [Dated comparison](forum-update-29.md), [ten results](tables/forum-status.csv) and [seven files](tables/file-fingerprints.csv) | A homepage match or a missing reference cannot establish what ran on a phone or whether every page changed |
 | Four different files had the same code | [Three address fingerprints](tables/address-comparison.csv) and [the six pair comparisons](forum-update-29.md#four-new-files-one-set-of-instructions) | The timestamps describe copies. We did not request the third address |

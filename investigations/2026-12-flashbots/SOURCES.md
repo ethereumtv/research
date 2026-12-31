@@ -14,6 +14,10 @@ In separate correspondence the operator identified the specific advisory below. 
 
 The [three-file comparison](supplement/browser-comparison.md) combines a separate operator report with historical public scans already in our records. We had the archived file hashes before receiving the comparison. The operator’s report is the source for what the browser stored.
 
+## A public report on Discourse Meta
+
+On 30 December, a self-hosted forum administrator [described a theme change](https://meta.discourse.org/t/site-hacked-they-installed-a-virus-component-which-puts-a-hidden-i-frame-that-hacks-site-visitors-devices-using-my-admin-account/421239) and [clarified what they removed](https://meta.discourse.org/t/site-hacked-they-installed-a-virus-component-which-puts-a-hidden-i-frame-that-hacks-site-visitors-devices-using-my-admin-account/421239/3). [Discourse support](https://meta.discourse.org/t/site-hacked-they-installed-a-virus-component-which-puts-a-hidden-i-frame-that-hacks-site-visitors-devices-using-my-admin-account/421239/6) assessed the likely entry point. The administrator later [outlined a recovery plan](https://meta.discourse.org/t/site-hacked-they-installed-a-virus-component-which-puts-a-hidden-i-frame-that-hacks-site-visitors-devices-using-my-admin-account/421239/9). We used these posts and the images in the opening post for our [dated comparison](supplement/operator-report-30.md). The administrator did not name the forum.
+
 ## The additional comparisons
 
 - The [29 December update](supplement/forum-update-29.md) uses our saved homepage and file observations. Roon Community, “URL:Phishing link?”, post 19 on 28 December, reported removal and an ongoing investigation. We omit links to affected discussions. The [Flashbots status page](https://status.flashbots.net/) covered Protect and did not establish the status of the forum.

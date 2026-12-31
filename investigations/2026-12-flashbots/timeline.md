@@ -73,6 +73,8 @@ All dates below are in December 2026. Times are UTC. We give dates or wider wind
 | 28, after 18:32:46 | [Two later reports](supplement/late-archive.md) matched the second opening file and both later scripts. One included the page reported by Intervals. | We identified the overlap on 29 December. The original set of 61 reports remains unchanged. |
 | 29, 07:06:37–07:09:06 | Four changed files [carry modification times 149 seconds apart](supplement/forum-update-29.md). | The headers give file times. We cannot identify an editor or exact theme edit time. |
 | 29, midday | Five forums served related code. Four public homepages showed no match. The Flashbots connection timed out. | [Ten comparison records](supplement/tables/forum-status.csv). We did not contact the third address or verify a complete cleanup. |
+| 30, public report | A [Discourse administrator](supplement/operator-report-30.md) reported that a theme component returned after removal. Discourse staff said the evidence strongly suggested exploitation of the known user API key flaw. | This is the report date. We cannot date the edits from the images or identify the key used. |
+| 31, comparison | The script addresses shown before and after the edit matched the first two entries in our [29 December table](supplement/tables/address-comparison.csv), in order. | We did not inspect the unnamed installation. We have not added it to the forum count. |
 
 ## Why there is no firm start date
 
